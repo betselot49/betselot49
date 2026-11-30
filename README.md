@@ -1,32 +1,84 @@
-<h1 align="center">Hello there 👋, I'm Betselot Kidane</h1>
-<h3 align="center">Competitive programmer and a passionate full-stack developer from Ethiopia</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=betselot49&label=Profile%20views&color=0e75b6&style=flat" alt="betselot49" /> </p>
-<img align="center" alt="code" src="https://res.cloudinary.com/practicaldev/image/fetch/s--enVmT-G4--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/7j8s2h4erdejm82dyyn7.png">
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=betselot49" alt="betselot49" /></a> </p>
+<img src="./assets/banner.svg" width="100%" alt="Betselot Kidane — Software Engineer · Agentic AI · Backend · Mobile" />
 
-- 🔭 I’m currently working on **Flutter Project**
+<br/>
 
-- 👨‍💻 All of my projects are available at [betselotkidane.netlify.app](betselotkidane.netlify.app)
+<a href="https://betselotkidane.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=7ee787" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/betselot-kidane-190454246/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/betselot49"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa657" alt="LeetCode" /></a>
+<a href="https://codeforces.com/profile/betselot"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=e3b341" alt="Codeforces" /></a>
+<a href="mailto:betselotkidane111@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff7b72" alt="Email" /></a>
 
-- 📫 How to reach me **betselotkidane111@gmail.com**
+</div>
 
-- ⚡ Fun fact **I like playing video games.**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/betselot-kidane-190454246/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/betselot-kidane-190454246/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/betselotkidane11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="betselotkidane11" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/betselot" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="betselot" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/betselot49" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="betselot49" height="30" width="40" /></a>
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami → Betselot Kidane, Software Engineer from Addis Ababa. Backend · Mobile · Agentic AI. Career: Elunic, Aladia, YallaGai, Amigos SACCO, A2SV." />
+
+<br/>
+
+## `~/now`
+
+```diff
++ building agentic AI systems   → LangGraph / LangChain multi-agent workflows, citation-grounded RAG
++ shipping backend services     → NestJS microservices, WebSockets, Redis, GCP Pub/Sub, Docker
++ crafting mobile apps          → Flutter with Clean Architecture, BLoC & TDD
++ solving problems for fun      → competitive programming, DSA, system design
+! open to remote roles & freelance work
+```
+
+## `~/stack`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,go,dart,java,cpp,cs&theme=dark&perline=8" alt="Languages: Python, TypeScript, JavaScript, Go, Dart, Java, C++, C#" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,django,dotnet,spring,react,nextjs,angular,flutter,firebase,figma&theme=dark&perline=12" alt="Frameworks: NestJS, Node.js, Express, Django, .NET, Spring, React, Next.js, Angular, Flutter, Firebase, Figma" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,gcp,aws,git,linux&theme=dark&perline=9" alt="Data & DevOps: MongoDB, PostgreSQL, MySQL, Redis, Docker, GCP, AWS, Git, Linux" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=7ee787" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=d2a8ff" alt="LangGraph" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## `~/projects`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=betselot49&show_icons=true&locale=en&layout=compact" alt="betselot49" /></p>
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| 🔬 [**Deep Research**](https://github.com/betselot49/deep_research_multi-agent_supervisor) | Three-phase multi-agent research system (Scope → Research → Write) with supervisor–researcher coordination and report synthesis | `Python` `LangGraph` |
+| 🧠 [**Hierarchical RAG Agent**](https://github.com/betselot49/langgraph-rag-agent-nodejs) | Routes each query to RAG, chart generation or a direct answer; multi-tenant, runs tools in parallel | `Node.js` `LangGraph` `Weaviate` `Gemini` |
+| 🏗️ **Syscode** | AI system-design practice platform: mock interviews, collaborative canvas and real-time feedback from a fine-tuned LLaMA 3 (graduation project) | `NestJS` `React` `MongoDB` `Stripe` |
+| 🎥 [**Next Meeting Room**](https://github.com/betselot49/Next-Meeting-Room) | Video meetings with scheduling, recordings and personal rooms | `Next.js` `Clerk` `Stream` |
+| ⚙️ [**C → MIPS Compiler**](https://github.com/betselot49/C-to-Mips-Assembly-Compiler) | Compiles a subset of C into MIPS assembly | `Python` `Flask` |
+| 🏆 [**Competitive Programming**](https://github.com/betselot49/Competitive-Programming) | My solutions from LeetCode, Codeforces and the A2SV program | `Python` |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=betselot49&show_icons=true&locale=en" alt="betselot49" /></p>
+## `~/stats`
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=betselot49&" alt="betselot49" /></p>
+<div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=betselot49&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=7ee787&text_color=c9d1d9&icon_color=79c0ff&border_color=30363d&border_radius=12" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=betselot49&layout=compact&langs_count=8&hide=html,css,c%2B%2B&bg_color=0d1117&title_color=7ee787&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=betselot49&background=0d1117&border=30363d&stroke=30363d&ring=7ee787&fire=ffa657&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=7ee787&sideLabels=c9d1d9&dates=8b949e&border_radius=12" alt="GitHub streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/betselot49/betselot49/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/betselot49/betselot49/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/betselot49/betselot49/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+```text
+01101100 01100101 01110100 00100111 01110011 00100000 01100010 01110101 01101001 01101100 01100100
+```
+
+<sub>↑ decode it &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=betselot49&label=visitors&color=0d1117&style=flat-square" alt="profile views" /></sub>
+
+</div>
