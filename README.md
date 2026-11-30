@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://betselotkidane.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=7ee787" alt="Portfolio" /></a>
+<a href="https://portfolio-latest-kappa-roan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=7ee787" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/betselot-kidane-190454246/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/betselot49"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa657" alt="LeetCode" /></a>
 <a href="https://codeforces.com/profile/betselot"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=e3b341" alt="Codeforces" /></a>

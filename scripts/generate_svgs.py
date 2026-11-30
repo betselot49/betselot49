@@ -118,6 +118,7 @@ SCRIPT = [
     ("out", [seg("focus:      ", BLUE), seg("LangGraph agents, RAG pipelines, NestJS microservices, Flutter")]),
     ("out", [seg("education:  ", BLUE), seg("BSc Software Engineering @ Addis Ababa University "), seg("(3.76/4.0)", DIM)]),
     ("out", [seg("community:  ", BLUE), seg("A2SV alumni · competitive programmer")]),
+    ("out", [seg("portfolio:  ", BLUE), seg("portfolio-latest-kappa-roan.vercel.app", BLUE)]),
     ("out", [seg("status:     ", BLUE), seg("● ", GREEN), seg("open to remote roles & freelance work", GREEN)]),
     ("gap",),
     ("cmd", "git log --oneline career"),
